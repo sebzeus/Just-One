@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jeux S3B Labs</title>
+<meta name="description" content="Des jeux de soirée sur téléphone, sans compte et sans téléchargement.">
+<meta name="theme-color" content="#FFF8F0">
+<link rel="icon" href="kifkif/icons/icon.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: 'Lilita One'; src: url(kifkif/fonts/lilita-one.woff2) format('woff2'); font-display: swap; }
+  @font-face { font-family: 'Nunito'; src: url(kifkif/fonts/nunito.woff2) format('woff2'); font-weight: 200 1000; font-display: swap; }
+  :root { --bg: #FFF8F0; --card: #FFFFFF; --text: #2D3047; --muted: #7A8496; --line: #E8ECF0; --accent: #FF6B35; --shadow: 0 8px 32px rgba(45,48,71,.13); color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1A1C2B; --card: #262940; --text: #F2F3F8; --muted: #A3AAC0; --line: #3A3E5C; --shadow: 0 8px 32px rgba(0,0,0,.35); color-scheme: dark; }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Nunito', system-ui, sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; min-height: 100dvh;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 16px 40px; }
+  header { text-align: center; margin-bottom: 28px; }
+  .brand { font-size: .8rem; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+  h1 { font-family: 'Lilita One', cursive; font-weight: 400; font-size: clamp(2.2rem, 9vw, 3rem); color: var(--accent); text-shadow: 3px 3px 0 #FFD166; line-height: 1.1; margin: 6px 0 8px; }
+  header p { color: var(--muted); font-weight: 700; }
+  .games { display: grid; gap: 16px; }
+  .game { display: flex; gap: 16px; align-items: center; background: var(--card); border-radius: 20px; box-shadow: var(--shadow); padding: 18px; text-decoration: none; color: inherit; transition: transform .12s; }
+  .game:active { transform: scale(.98); }
+  .game img { width: 84px; height: 84px; border-radius: 20px; flex: none; }
+  .game h2 { font-family: 'Lilita One', cursive; font-weight: 400; font-size: 1.5rem; }
+  .game p { color: var(--muted); font-size: .92rem; font-weight: 600; line-height: 1.45; margin-top: 2px; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .tags span { font-size: .72rem; font-weight: 800; padding: 3px 9px; border-radius: 50px; background: var(--bg); color: var(--muted); }
+  .play { margin-left: auto; flex: none; background: var(--accent); color: #fff; font-weight: 800; padding: 10px 16px; border-radius: 50px; font-size: .95rem; }
+  .soon { border: 2px dashed var(--line); border-radius: 20px; padding: 18px; text-align: center; color: var(--muted); font-weight: 700; font-size: .92rem; }
+  footer { text-align: center; margin-top: 28px; font-size: .78rem; color: var(--muted); font-weight: 700; }
+  @media (max-width: 420px) { .play { display: none; } .game img { width: 72px; height: 72px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">S3B Labs</div>
+    <h1>Jeux de soirée</h1>
+    <p>Sur vos téléphones, sans compte, sans téléchargement.</p>
+  </header>
+  <div class="games">
+    <a class="game" href="kifkif/">
+      <img src="kifkif/icons/icon.svg" alt="">
+      <div>
+        <h2>Kif-Kif</h2>
+        <p>Faites deviner un mot avec un seul indice chacun. Deux indices pareils ? Éliminés !</p>
+        <div class="tags"><span>3 à 8 joueurs</span><span>Coopératif</span><span>Marche sans réseau</span></div>
+      </div>
+      <span class="play">Jouer</span>
+    </a>
+    <div class="soon">D'autres jeux arrivent bientôt…</div>
+  </div>
+  <footer>© S3B Labs</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  // Jeux S3B Labs (menu + Kif-Kif) : site + salles multijoueur, sur Cloudflare (même recette que Clicly)
+  "name": "jeux-s3blabs",
+  "main": "src/index.js",
+  "compatibility_date": "2025-09-15",
+  "workers_dev": true,
+  "preview_urls": false,
+
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+
+  "durable_objects": {
+    "bindings": [{ "name": "ROOMS", "class_name": "GameRoom" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameRoom"] }],
+
+  "routes": [{ "pattern": "jeux.s3blabs.com", "custom_domain": true }],
+
+  "observability": { "enabled": true }
+}

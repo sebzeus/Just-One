@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "jeux-s3blabs",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["wrangler", "dev", "--port", "8790", "--ip", "127.0.0.1"],
+      "port": 8790,
+      "url": "http://localhost:8790"
+    }
+  ]
+}
