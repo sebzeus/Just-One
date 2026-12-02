@@ -1,6 +1,6 @@
 // Garde une copie du jeu sur le téléphone pour qu'il fonctionne sans réseau.
 // Après chaque mise en ligne, changer VERSION pour que les téléphones prennent la nouvelle version.
-const VERSION = 'kifkif-3';
+const VERSION = 'kifkif-4';
 const FILES = [
   './', './style.css', './app.js', './engine.js', './words.js',
   './manifest.webmanifest', './icons/icon.svg', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png',

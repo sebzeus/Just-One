@@ -172,7 +172,8 @@ function gameoverCard(g, buttons) {
     ${wonWords.length ? `<div class="label">Trouvés</div><div class="wordlist">${wonWords.map(esc).join(' · ')}</div>` : ''}
     ${lostWords.length ? `<div class="label" style="margin-top:10px">Perdus</div><div class="wordlist">${lostWords.map(esc).join(' · ')}</div>` : ''}
     <div class="stack">${buttons}</div>
-  </div>`;
+  </div>
+  <a class="promo" href="https://clicly.app/?utm_source=kifkif&utm_medium=fin-de-partie" target="_blank" rel="noopener">📸 Vous organisez une fête ? Récupérez les photos de tous vos invités avec <b>Clicly</b> →</a>`;
 }
 
 const LEVEL_HINTS = { facile: 'Mots connus de tous, idéal avec des enfants', normal: 'Un mélange de mots faciles et moyens', difficile: 'Des mots plus rares, pour les experts' };

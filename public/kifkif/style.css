@@ -149,3 +149,5 @@ button.clue { cursor: pointer; }
 .confetti-piece { position: absolute; top: -20px; border-radius: 2px; animation: fall 1.4s ease-in forwards; }
 @keyframes fall { to { transform: translateY(110vh) rotate(720deg); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+.promo { display: block; text-align: center; font-size: .8rem; font-weight: 700; color: var(--muted); text-decoration: none; margin: 4px 12px 0; line-height: 1.4; }
+.promo b { color: var(--text, inherit); text-decoration: underline; }
